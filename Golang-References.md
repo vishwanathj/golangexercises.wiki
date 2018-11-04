@@ -3,3 +3,5 @@ https://golang.org/doc/install
 https://golang.org/doc/code.html
 
 https://gowebexamples.com/hello-world/
+
+https://golangbot.com/golang-tutorial-part-1-introduction-and-installation/
