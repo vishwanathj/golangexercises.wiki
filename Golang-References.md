@@ -11,3 +11,5 @@ https://golangbot.com/golang-tutorial-part-1-introduction-and-installation/
 https://thenewstack.io/make-a-restful-json-api-go/
 
 https://grpc.io/docs/quickstart/go.html
+
+https://www.jetbrains.com/help/go/install-and-set-up-product.html
