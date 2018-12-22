@@ -20,3 +20,5 @@ Setting GOROOT in GOLAND ( https://github.com/go-lang-plugin-org/go-lang-idea-pl
    sudo ln -s /usr/local/go/ /Users/<username>/gosdk
    Next, from goland IDE, open preferences, go to Go->GOROOT and point to the symlink just created.
    (NOTE: I had to do the above as I was not able to point directly to /usr/local/go/ from goland GUI)
+
+http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
