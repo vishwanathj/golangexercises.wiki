@@ -22,3 +22,6 @@ Setting GOROOT in GOLAND ( https://github.com/go-lang-plugin-org/go-lang-idea-pl
    (NOTE: I had to do the above as I was not able to point directly to /usr/local/go/ from goland GUI)
 
 http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
+
+Top 10 imported GO repos
+https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
