@@ -25,3 +25,6 @@ http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
 
 Top 10 imported GO repos
 https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
+
+JSON schema example (not golang related)
+- http://geraintluff.github.io/json-schema/example2.html
