@@ -29,3 +29,4 @@ https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915
 JSON schema example (not golang related)
 - http://geraintluff.github.io/json-schema/example2.html
 - https://json-schema-validator.herokuapp.com/index.jsp
+- https://github.com/epoberezkin/ajv/issues/139
