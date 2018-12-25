@@ -33,3 +33,6 @@ JSON schema example (not golang related)
 - https://stackoverflow.com/questions/49442799/validate-yaml-schema-with-golang-semantic-check
 - https://github.com/santhosh-tekuri/jsonschema
 - https://json-schema.org/latest/json-schema-validation.html
+
+Regex related links
+- http://www.marcusoft.net/2008/11/regular-expression-for-even-number.html
