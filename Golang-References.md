@@ -32,3 +32,4 @@ JSON schema example (not golang related)
 - https://github.com/epoberezkin/ajv/issues/139
 - https://stackoverflow.com/questions/49442799/validate-yaml-schema-with-golang-semantic-check
 - https://github.com/santhosh-tekuri/jsonschema
+- https://json-schema.org/latest/json-schema-validation.html
