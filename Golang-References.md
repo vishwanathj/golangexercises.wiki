@@ -32,7 +32,7 @@ JSON schema example (not golang related)
 - https://github.com/epoberezkin/ajv/issues/139
 - https://stackoverflow.com/questions/49442799/validate-yaml-schema-with-golang-semantic-check
 - https://github.com/santhosh-tekuri/jsonschema
-- https://json-schema.org/latest/json-schema-validation.html
+- https://json-schema.org/latest/json-schema-validation.html (A Must Read)
 - https://medium.com/@lestrrat/json-schema-and-go-3c7439959077 (Review this to see if it can be used)
 
 Regex related links
