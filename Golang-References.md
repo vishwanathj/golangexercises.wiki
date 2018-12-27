@@ -12,6 +12,8 @@ https://thenewstack.io/make-a-restful-json-api-go/
 
 https://grpc.io/docs/quickstart/go.html
 
+https://medium.com/@benbjohnson/standard-package-layout-7cdbc8391fc1
+
 https://www.jetbrains.com/help/go/install-and-set-up-product.html
 
 Setting GOROOT in GOLAND ( https://github.com/go-lang-plugin-org/go-lang-idea-plugin/issues/2434 ) on MAC
