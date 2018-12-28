@@ -14,6 +14,8 @@ https://grpc.io/docs/quickstart/go.html
 
 https://medium.com/@benbjohnson/standard-package-layout-7cdbc8391fc1
 
+https://hackernoon.com/make-yourself-a-go-web-server-with-mongodb-go-on-go-on-go-on-48f394f24e
+
 https://www.jetbrains.com/help/go/install-and-set-up-product.html
 
 Setting GOROOT in GOLAND ( https://github.com/go-lang-plugin-org/go-lang-idea-plugin/issues/2434 ) on MAC
