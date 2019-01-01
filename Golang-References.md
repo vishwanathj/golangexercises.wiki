@@ -25,6 +25,8 @@ Setting GOROOT in GOLAND ( https://github.com/go-lang-plugin-org/go-lang-idea-pl
    Next, from goland IDE, open preferences, go to Go->GOROOT and point to the symlink just created.
    (NOTE: I had to do the above as I was not able to point directly to /usr/local/go/ from goland GUI)
 
+http://json2struct.mervine.net/ --> Utility that converts json to golang struct
+
 http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
 
 https://stackoverflow.com/questions/50889485/how-should-i-handle-uuid-fields-using-mgo
