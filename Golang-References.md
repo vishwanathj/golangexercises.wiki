@@ -31,6 +31,8 @@ http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
 
 https://stackoverflow.com/questions/50889485/how-should-i-handle-uuid-fields-using-mgo
 
+https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-handlers
+
 Top 10 imported GO repos
 https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
 
