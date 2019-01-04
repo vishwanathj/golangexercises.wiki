@@ -33,6 +33,8 @@ http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
 
 https://stackoverflow.com/questions/50889485/how-should-i-handle-uuid-fields-using-mgo
 
+https://www.reddit.com/r/golang/comments/78s0xs/how_to_initialized_a_nested_struct/
+
 Docker and golang
 =================
 
