@@ -14,7 +14,7 @@ https://grpc.io/docs/quickstart/go.html
 
 https://medium.com/@benbjohnson/standard-package-layout-7cdbc8391fc1
 
-https://hackernoon.com/make-yourself-a-go-web-server-with-mongodb-go-on-go-on-go-on-48f394f24e
+https://hackernoon.com/make-yourself-a-go-web-server-with-mongodb-go-on-go-on-go-on-48f394f24e --> prototyped
 
 https://www.jetbrains.com/help/go/install-and-set-up-product.html
 
@@ -33,7 +33,19 @@ http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
 
 https://stackoverflow.com/questions/50889485/how-should-i-handle-uuid-fields-using-mgo
 
+http-handlers testing links
+============================
 https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-handlers
+
+https://github.com/gorilla/mux
+
+https://blog.questionable.services/article/testing-http-handlers-go/
+
+https://www.reddit.com/r/golang/comments/62n0za/having_issues_testing_http_handlers/
+
+https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-handlers
+
+https://gist.github.com/cespare/4992458 --> Example of testing Go HTTP servers using httptest.Server
 
 Top 10 imported GO repos
 https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
