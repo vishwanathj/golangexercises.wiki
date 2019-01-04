@@ -42,6 +42,8 @@ https://github.com/alextanhongpin/go-docker-multi-stage-build
 
 https://github.com/frankgreco/gobuild/blob/master/Dockerfile
 
+https://blog.frankgrecojr.com/gobuild/
+
 
 http-handlers testing links
 ============================
