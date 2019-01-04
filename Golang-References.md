@@ -33,6 +33,16 @@ http://ghodss.com/2014/the-right-way-to-handle-yaml-in-golang/
 
 https://stackoverflow.com/questions/50889485/how-should-i-handle-uuid-fields-using-mgo
 
+Docker and golang
+=================
+
+https://medium.com/@xcoulon/straightforward-multi-stage-build-with-a-single-dockerfile-and-a-makefile-dd558fd9acff
+
+https://github.com/alextanhongpin/go-docker-multi-stage-build
+
+https://github.com/frankgreco/gobuild/blob/master/Dockerfile
+
+
 http-handlers testing links
 ============================
 https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-handlers
