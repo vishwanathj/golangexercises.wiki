@@ -48,6 +48,8 @@ https://github.com/frankgreco/gobuild/blob/master/Dockerfile
 
 https://blog.frankgrecojr.com/gobuild/
 
+https://github.com/thockin/go-build-template
+
 
 http-handlers testing links
 ============================
