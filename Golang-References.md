@@ -20,6 +20,8 @@ https://www.jetbrains.com/help/go/install-and-set-up-product.html
 
 https://github.com/vektra/mockery
 
+https://coderwall.com/p/_fmbug/go-get-path-to-current-file
+
 Setting GOROOT in GOLAND ( https://github.com/go-lang-plugin-org/go-lang-idea-plugin/issues/2434 ) on MAC
 - you can use ⌘+shift+G in finder and enter /usr/local/go
 - setup a soft link as follows
