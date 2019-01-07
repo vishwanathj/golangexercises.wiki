@@ -55,6 +55,8 @@ https://github.com/thockin/go-build-template
 
 https://sahilm.com/makefiles-for-golang/
 
+http://3musketeers.io/
+
 http-handlers testing links
 ============================
 https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-handlers
