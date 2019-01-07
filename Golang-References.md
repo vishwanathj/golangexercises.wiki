@@ -46,10 +46,14 @@ https://github.com/alextanhongpin/go-docker-multi-stage-build
 
 https://github.com/frankgreco/gobuild/blob/master/Dockerfile
 
+Makefiles
+==========
+
 https://blog.frankgrecojr.com/gobuild/
 
 https://github.com/thockin/go-build-template
 
+https://sahilm.com/makefiles-for-golang/
 
 http-handlers testing links
 ============================
