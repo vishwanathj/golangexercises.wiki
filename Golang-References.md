@@ -83,6 +83,7 @@ JSON schema example (not golang related)
 - https://json-schema.org/latest/json-schema-validation.html (A Must Read)
 - https://medium.com/@lestrrat/json-schema-and-go-3c7439959077 (Review this to see if it can be used)
 - https://www.liquid-technologies.com/online-json-to-schema-converter
+- https://github.com/alecthomas/jsonschema
 
 Regex related links
 - http://www.marcusoft.net/2008/11/regular-expression-for-even-number.html
