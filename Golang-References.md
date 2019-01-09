@@ -96,3 +96,4 @@ Jenkins for golang
 - https://stefanprodan.com/2016/continuous-integration-with-jenkins-and-disposable-containers/
 - https://medium.com/pantomath/go-tools-gitlab-how-to-do-continuous-integration-like-a-boss-941a3a9ad0b6
 - https://stackoverflow.com/questions/10498554/jenkins-linking-to-my-local-git-repository
+- https://mohitgoyal.co/2017/02/15/upgrade-jenkins-server-to-a-new-version/
