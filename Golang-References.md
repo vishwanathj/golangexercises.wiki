@@ -90,6 +90,7 @@ JSON schema example (not golang related)
 Regex related links
 - http://www.marcusoft.net/2008/11/regular-expression-for-even-number.html
 - https://regex101.com/
+- http://blog.markhatton.co.uk/2011/03/15/regular-expressions-for-ip-addresses-cidr-ranges-and-hostnames/
 
 Mongo and golang
 - https://github.com/donvito/learngo/tree/master/mongo-microservice
