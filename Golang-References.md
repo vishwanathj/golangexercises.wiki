@@ -71,6 +71,8 @@ https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-ha
 
 https://gist.github.com/cespare/4992458 --> Example of testing Go HTTP servers using httptest.Server
 
+https://github.com/peterbourgon/mergemap
+
 Top 10 imported GO repos
 https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
 
