@@ -98,6 +98,7 @@ Regex related links
 
 Mongo and golang
 - https://github.com/donvito/learngo/tree/master/mongo-microservice
+- https://medium.com/@mvmaasakkers/writing-integration-tests-with-mongodb-support-231580a566cd
 
 Jenkins for golang
 - https://stefanprodan.com/2016/continuous-integration-with-jenkins-and-disposable-containers/
