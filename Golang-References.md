@@ -39,6 +39,8 @@ https://www.reddit.com/r/golang/comments/78s0xs/how_to_initialized_a_nested_stru
 
 https://darahayes.com/publishing-golang-libraries-comprehensive-guide/
 
+https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
+
 Docker and golang
 =================
 
