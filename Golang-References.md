@@ -85,6 +85,7 @@ https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915
 Golang tools
 ============
 - https://blog.golang.org/cover
+- https://blog.sideci.com/lets-use-go-vet-the-standard-tool-for-analyzing-go-s-source-code-59435ea71059
 
 JSON schema example (not golang related)
 ========================================
