@@ -41,6 +41,8 @@ https://darahayes.com/publishing-golang-libraries-comprehensive-guide/
 
 https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
+http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ)
+
 Docker and golang
 =================
 
