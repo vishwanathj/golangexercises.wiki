@@ -80,7 +80,12 @@ https://github.com/peterbourgon/mergemap
 Top 10 imported GO repos
 https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
 
+Golang tools
+============
+- https://blog.golang.org/cover
+
 JSON schema example (not golang related)
+========================================
 - http://geraintluff.github.io/json-schema/example2.html
 - https://json-schema-validator.herokuapp.com/index.jsp
 - https://github.com/epoberezkin/ajv/issues/139
@@ -94,15 +99,18 @@ JSON schema example (not golang related)
 - https://json-schema.org/understanding-json-schema/
 
 Regex related links
+===================
 - http://www.marcusoft.net/2008/11/regular-expression-for-even-number.html
 - https://regex101.com/
 - http://blog.markhatton.co.uk/2011/03/15/regular-expressions-for-ip-addresses-cidr-ranges-and-hostnames/
 
 Mongo and golang
+================
 - https://github.com/donvito/learngo/tree/master/mongo-microservice
 - https://medium.com/@mvmaasakkers/writing-integration-tests-with-mongodb-support-231580a566cd
 
 Jenkins for golang
+==================
 - https://stefanprodan.com/2016/continuous-integration-with-jenkins-and-disposable-containers/
 - https://medium.com/pantomath/go-tools-gitlab-how-to-do-continuous-integration-like-a-boss-941a3a9ad0b6
 - https://stackoverflow.com/questions/10498554/jenkins-linking-to-my-local-git-repository [Use the mounting the git repository folder approach]
