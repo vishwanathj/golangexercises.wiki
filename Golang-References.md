@@ -82,6 +82,10 @@ https://github.com/peterbourgon/mergemap
 Top 10 imported GO repos
 https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915a07
 
+Testing related
+===============
+- https://github.com/vfarcic/go-demo
+
 Golang tools
 ============
 - https://blog.golang.org/cover
