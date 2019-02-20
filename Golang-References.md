@@ -132,6 +132,7 @@ Jenkins for golang
 - https://mohitgoyal.co/2017/02/15/upgrade-jenkins-server-to-a-new-version/
 - https://zpjiang.me/2017/08/09/Setup-Jenkins-for-Go-Projects/
 - https://medium.com/@hakdogan/an-end-to-end-tutorial-to-continuous-integration-and-continuous-delivery-by-dockerize-jenkins-f5b9b45b610d
+- https://stackoverflow.com/questions/48128470/jenkins-cant-open-make
 
 LOGGING Related
 - https://www.alexedwards.net/blog/making-and-using-middleware (Logging to Files)
