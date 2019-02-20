@@ -69,6 +69,8 @@ https://ops.tips/blog/minimal-golang-makefile/
 
 https://medium.com/pantomath/go-tools-gitlab-how-to-do-continuous-integration-like-a-boss-941a3a9ad0b6
 
+https://stackoverflow.com/questions/48128470/jenkins-cant-open-make
+
 http-handlers testing links
 ============================
 https://www.digitalflapjack.com/blog/2018/4/10/better-testing-for-golang-http-handlers
