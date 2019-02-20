@@ -128,6 +128,7 @@ Jenkins for golang
 - https://medium.com/pantomath/go-tools-gitlab-how-to-do-continuous-integration-like-a-boss-941a3a9ad0b6
 - https://stackoverflow.com/questions/10498554/jenkins-linking-to-my-local-git-repository [Use the mounting the git repository folder approach]
 - https://mohitgoyal.co/2017/02/15/upgrade-jenkins-server-to-a-new-version/
+- https://zpjiang.me/2017/08/09/Setup-Jenkins-for-Go-Projects/
 
 LOGGING Related
 - https://www.alexedwards.net/blog/making-and-using-middleware (Logging to Files)
