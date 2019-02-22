@@ -134,6 +134,7 @@ Jenkins for golang
 - https://medium.com/@hakdogan/an-end-to-end-tutorial-to-continuous-integration-and-continuous-delivery-by-dockerize-jenkins-f5b9b45b610d
 - https://stackoverflow.com/questions/48128470/jenkins-cant-open-make
 - https://github.com/envimate/golang-coverage-report  && https://wiki.jenkins.io/display/JENKINS/Plugin+tutorial
+- https://github.com/t-yuki/gocover-cobertura
 
 LOGGING Related
 - https://www.alexedwards.net/blog/making-and-using-middleware (Logging to Files)
