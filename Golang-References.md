@@ -43,6 +43,10 @@ https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
 http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ)
 
+Microservices and Golang
+========================
+- https://ewanvalentine.io/microservices-in-golang-part-1/
+
 Docker and golang
 =================
 
