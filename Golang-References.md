@@ -46,6 +46,7 @@ http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ
 Microservices and Golang
 ========================
 - https://ewanvalentine.io/microservices-in-golang-part-1/
+- https://github.com/johanbrandhorst/grpc-json-example
 
 Docker and golang
 =================
