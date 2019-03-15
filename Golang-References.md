@@ -103,6 +103,7 @@ Golang tools
 ============
 - https://blog.golang.org/cover
 - https://blog.sideci.com/lets-use-go-vet-the-standard-tool-for-analyzing-go-s-source-code-59435ea71059
+- https://www.ueber.net/who/mjl/blog/p/experiences-with-go-modules/
 
 JSON schema example (not golang related)
 ========================================
