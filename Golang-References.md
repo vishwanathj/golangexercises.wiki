@@ -45,7 +45,8 @@ http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ
 
 golang protobug related
 =======================
-https://medium.com/@erika_dike/installing-the-protobuf-compiler-on-a-mac-a0d397af46b8
+- https://medium.com/@erika_dike/installing-the-protobuf-compiler-on-a-mac-a0d397af46b8
+- https://apple.stackexchange.com/questions/108513/cant-exec-glibtoolize-no-such-file-or-directory
 
 Microservices and Golang
 ========================
