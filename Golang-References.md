@@ -52,6 +52,7 @@ Microservices and Golang
 ========================
 - https://ewanvalentine.io/microservices-in-golang-part-1/
 - https://github.com/johanbrandhorst/grpc-json-example
+- https://medium.com/@amsokol.com/tutorial-how-to-develop-go-grpc-microservice-with-http-rest-endpoint-middleware-kubernetes-daebb36a97e9
 
 Docker and golang
 =================
