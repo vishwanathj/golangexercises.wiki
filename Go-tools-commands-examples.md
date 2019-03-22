@@ -1,0 +1,1 @@
+1. go tool cover -html=results/coverage_integration.out
