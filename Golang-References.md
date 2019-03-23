@@ -43,6 +43,11 @@ https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
 https://flaviocopes.com/go-filesystem-structure/
 
+golang project structure
+=========================
+- https://github.com/golang-standards/project-layout
+- https://flaviocopes.com/go-filesystem-structure/
+
 golang protobug related
 =======================
 - https://medium.com/@erika_dike/installing-the-protobuf-compiler-on-a-mac-a0d397af46b8
