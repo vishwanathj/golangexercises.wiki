@@ -41,7 +41,7 @@ https://darahayes.com/publishing-golang-libraries-comprehensive-guide/
 
 https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
-http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ)
+https://flaviocopes.com/go-filesystem-structure/
 
 golang protobug related
 =======================
@@ -105,6 +105,7 @@ https://medium.com/@_orcaman/most-imported-golang-packages-some-insights-fb12915
 Testing related
 ===============
 - https://github.com/vfarcic/go-demo
+- http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ)
 
 Golang tools
 ============
