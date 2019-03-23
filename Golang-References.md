@@ -41,8 +41,6 @@ https://darahayes.com/publishing-golang-libraries-comprehensive-guide/
 
 https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
-https://flaviocopes.com/go-filesystem-structure/
-
 golang project structure
 =========================
 - https://github.com/golang-standards/project-layout
