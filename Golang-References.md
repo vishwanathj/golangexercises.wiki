@@ -41,6 +41,10 @@ https://darahayes.com/publishing-golang-libraries-comprehensive-guide/
 
 https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
+golang configuration related
+============================
+- https://container-solutions.com/golang-configuration-in-12-factor-applications/
+
 golang project structure
 =========================
 - https://github.com/golang-standards/project-layout
