@@ -44,6 +44,8 @@ https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 golang configuration related
 ============================
 - https://container-solutions.com/golang-configuration-in-12-factor-applications/
+- http://pradippatil.com/post/viper/
+- https://github.com/spf13/viper
 
 golang project structure
 =========================
