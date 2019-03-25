@@ -113,6 +113,7 @@ Testing related
 ===============
 - https://github.com/vfarcic/go-demo
 - http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ)
+- https://golang.org/doc/go1.10#test (note the point about test caching)
 
 Golang tools
 ============
