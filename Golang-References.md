@@ -48,6 +48,7 @@ golang configuration related
 - https://github.com/spf13/viper
 - https://medium.com/@felipedutratine/manage-config-in-golang-to-get-variables-from-file-and-env-variables-33d876887152
 - http://ctobyday.com/golang-configuration
+- https://stackoverflow.com/questions/26537806/how-to-access-flags-outside-of-main-package
 
 golang project structure
 =========================
