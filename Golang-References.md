@@ -46,6 +46,8 @@ golang configuration related
 - https://container-solutions.com/golang-configuration-in-12-factor-applications/
 - http://pradippatil.com/post/viper/
 - https://github.com/spf13/viper
+- https://medium.com/@felipedutratine/manage-config-in-golang-to-get-variables-from-file-and-env-variables-33d876887152
+- http://ctobyday.com/golang-configuration
 
 golang project structure
 =========================
