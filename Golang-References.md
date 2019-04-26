@@ -125,6 +125,7 @@ Golang tools
 - https://blog.golang.org/cover
 - https://blog.sideci.com/lets-use-go-vet-the-standard-tool-for-analyzing-go-s-source-code-59435ea71059
 - https://www.ueber.net/who/mjl/blog/p/experiences-with-go-modules/
+- https://medium.com/@prasincs/open-source-static-analysis-for-security-in-2018-part-3-go-8018507568bb
 
 JSON schema example (not golang related)
 ========================================
