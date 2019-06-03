@@ -120,6 +120,10 @@ Testing related
 - http://peter.bourgon.org/go-in-production/#testing-and-validation   (A GOOD READ)
 - https://golang.org/doc/go1.10#test (note the point about test caching)
 
+Security related
+================
+- https://github.com/securego/gosec
+
 Golang tools
 ============
 - https://blog.golang.org/cover
