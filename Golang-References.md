@@ -123,6 +123,7 @@ Testing related
 Security related
 ================
 - https://github.com/securego/gosec
+- https://www.kaihag.com/https-and-go/
 
 Golang tools
 ============
