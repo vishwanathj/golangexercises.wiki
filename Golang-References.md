@@ -124,6 +124,7 @@ Security related
 ================
 - https://github.com/securego/gosec
 - https://www.kaihag.com/https-and-go/
+- https://brendanr.net/blog/go-docker-https/
 
 Golang tools
 ============
