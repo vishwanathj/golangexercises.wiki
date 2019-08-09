@@ -56,7 +56,11 @@ golang project structure
 =========================
 - https://github.com/golang-standards/project-layout
 - https://flaviocopes.com/go-filesystem-structure/
+
+golang Dependency management
+=============================
 - https://golang.github.io/dep/docs/introduction.html
+- https://stackoverflow.com/questions/45224563/how-to-specify-the-exact-version-of-a-dependency
 
 golang protobug related
 =======================
