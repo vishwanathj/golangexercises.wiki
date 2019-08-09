@@ -56,6 +56,7 @@ golang project structure
 =========================
 - https://github.com/golang-standards/project-layout
 - https://flaviocopes.com/go-filesystem-structure/
+- https://golang.github.io/dep/docs/introduction.html
 
 golang protobug related
 =======================
