@@ -43,6 +43,10 @@ https://nordicapis.com/7-frameworks-to-build-a-rest-api-in-go/
 
 http://p.agnihotry.com/post/understanding_the_context_package_in_golang/
 
+code review related:
+====================
+https://github.com/golang/go/wiki/CodeReviewComments#imports
+
 golang configuration related
 ============================
 - https://container-solutions.com/golang-configuration-in-12-factor-applications/
