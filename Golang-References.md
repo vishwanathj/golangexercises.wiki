@@ -14,7 +14,7 @@ https://grpc.io/docs/quickstart/go.html
 
 https://medium.com/@benbjohnson/standard-package-layout-7cdbc8391fc1
 
-https://hackernoon.com/make-yourself-a-go-web-server-with-mongodb-go-on-go-on-go-on-48f394f24e --> prototyped
+https://hackernoon.com/make-yourself-a-go-web-server-with-mongodb-go-on-go-on-go-on-48f394f24e --> prototyped (https://github.com/eamonnmcevoy/go_rest_api)
 
 https://www.jetbrains.com/help/go/install-and-set-up-product.html
 
